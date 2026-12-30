@@ -2,6 +2,8 @@
 
 JavaScript is the language of the web. In these four lessons, you'll learn its basics.
 
+New to programming? Start with [JavaScript, Step by Step](javascript-for-beginners/README.md), a friendly introduction to the language and what people use it for.
+
 ## Topics
 
 1. [Variables and Data Types](1-data-types/README.md)

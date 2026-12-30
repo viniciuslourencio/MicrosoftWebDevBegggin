@@ -38,6 +38,13 @@ test.describe('docsify site', () => {
     }
   });
 
+  test('the optional JavaScript guide is linked from the course index', async ({ page }) => {
+    await openLesson(page, '/');
+    await page.getByRole('link', { name: 'step-by-step, beginner-friendly guide' }).click();
+    await expect(page.locator('.markdown-section h1').first()).toHaveText('JavaScript, Step by Step');
+    await expect(page.locator('.markdown-section')).toContainText('Where is JavaScript used?');
+  });
+
   test('every lesson listed in docs/_sidebar.md exists and renders', async ({ page }) => {
     expect(sidebarRoutes.length).toBeGreaterThan(20);
     await openLesson(page, '/');

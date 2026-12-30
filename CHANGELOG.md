@@ -4,6 +4,8 @@ This log highlights changes that affect how learners and contributors use the En
 
 ## Unreleased
 
+- Added an optional, child-friendly JavaScript guide covering the language's basics and common uses.
+
 - The typing game now enables its input when a round starts, preventing an error if learners try to type before choosing Start.
 
 - Quizzes now download only the selected language and display Persian questions right to left. Refreshing the bank dashboard keeps the account visible. The memory game builds without fetching fonts.

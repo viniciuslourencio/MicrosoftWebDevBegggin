@@ -173,6 +173,8 @@ If you like a routine, try two lessons a week. Set aside 30–60 minutes on stud
 
 ## 🗃️ Lessons
 
+New to JavaScript? Start with this [step-by-step, beginner-friendly guide](./2-js-basics/javascript-for-beginners/README.md) before the core lessons.
+
 |     |                       Project Name                       |                            Concepts Taught                             | Learning Objectives                                                                                                                 |                                                         Linked Lesson                                                          |         Author          |
 | :-: | :------------------------------------------------------: | :--------------------------------------------------------------------: | ----------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------: | :---------------------: |
 | 01  |                     Getting Started                      |           Introduction to Programming and Tools of the Trade           | Learn the basic underpinnings behind most programming languages and about software that helps professional developers do their jobs | [Intro to Programming Languages and Tools of the Trade](./1-getting-started-lessons/1-intro-to-programming-languages/README.md) |         Jasmine         |
