@@ -12,12 +12,12 @@
     "report": "playwright show-report"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.1",
     "cdn-docsify-5.1.0": "npm:docsify@5.1.0",
     "cdn-docsify-themeable-0.9.0": "npm:docsify-themeable@0.9.0",
     "cdn-font-awesome-7.3.1": "npm:@fortawesome/fontawesome-free@7.3.1",
     "http-server": "14.1.1",
-    "markdownlint-cli2": "0.24.2"
+    "markdownlint-cli2": "0.25.0"
   },
   "overrides": {
     "katex": "0.19.1"
