@@ -1,0 +1,29 @@
+{
+	"name": "web-dev-for-beginners",
+	"version": "1.0.0",
+	"description": "Web Dev for Beginners - A Curriculum",
+	"main": "index.js",
+	"scripts": {
+		"convert": "node scripts/build-pdf.mjs"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/microsoft/Web-Dev-For-Beginners.git"
+	},
+	"keywords": [
+		"web",
+		"dev",
+		"development",
+		"curriculum"
+	],
+	"author": "Microsoft Cloud Advocates",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/microsoft/Web-Dev-For-Beginners/issues"
+	},
+	"homepage": "https://github.com/microsoft/Web-Dev-For-Beginners#readme",
+	"devDependencies": {
+		"marked": "^18.4.1",
+		"playwright": "1.65.2"
+	}
+}
